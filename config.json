@@ -1,0 +1,18 @@
+{
+  "interval_sec": 5,
+  "ping_count": 2,
+  "fail_threshold": 3,
+  "dynamic_endpoints": [
+    {"name":"IndiHome", "url":"https://ifconfig.me"}
+  ],
+  "targets": [
+    {"name":"Server","host":"192.168.8.8"},
+    {"name":"Desktop","host":"192.168.9.1"},
+    {"name":"WiFi","host":"192.168.11.1"},
+    {"name":"Mitraskon","host":"mitraskon.com"},
+    {"name":"Mitralindo","host":"mitralindo.com"},
+    {"name":"Trekons","host":"trekons.com"}
+  ],
+  "keep_awake": true,
+  "toast_notifications": false
+}
